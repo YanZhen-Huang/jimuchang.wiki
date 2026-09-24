@@ -4,7 +4,7 @@
 >
 > 拖积木定义演示流程，一键全屏放映，还能导出单文件网页放映包发给任何人。
 
-![编辑界面 · 右键菜单](screenshots/context-menu.png)
+![编辑界面 · 右键菜单](https://raw.githubusercontent.com/wiki/YanZhen-Huang/jimuchang/screenshots/context-menu.png)
 
 ---
 
@@ -75,11 +75,11 @@
 
 | 3D 模型与骨骼动画 | 图表与特效 |
 |---|---|
-| ![3D](screenshots/3d-showcase.png) | ![charts](screenshots/charts-effects.png) |
+| ![3D](https://raw.githubusercontent.com/wiki/YanZhen-Huang/jimuchang/screenshots/3d-showcase.png) | ![charts](https://raw.githubusercontent.com/wiki/YanZhen-Huang/jimuchang/screenshots/charts-effects.png) |
 
 | 内置帮助页 | 浅色主题 |
 |---|---|
-| ![help](screenshots/help.png) | ![light](screenshots/light-theme.png) |
+| ![help](https://raw.githubusercontent.com/wiki/YanZhen-Huang/jimuchang/screenshots/help.png) | ![light](https://raw.githubusercontent.com/wiki/YanZhen-Huang/jimuchang/screenshots/light-theme.png) |
 
 界面为**三栏布局**：左侧积木工作区（含分类工具箱）· 右侧舞台预览与属性面板 · 底部关键帧轨道编辑器（按需弹出）。深色/浅色主题一键切换。
 
